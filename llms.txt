@@ -1,0 +1,10 @@
+# Dawnstar Digital Lab
+> Independent SEO & Generative Engine Optimization (GEO) portfolio of [João Vitor Morandi].
+
+## Focus Areas
+- Technical SEO & Core Web Vitals
+- JSON-LD Structured Data & Entity Optimization
+- Generative Engine Optimization (GEO) & Answer Engine Optimization (AEO)
+
+## Key Pages
+- [Homepage & Case Studies](https://github.io): Overview of projects, certifications, and technical stack.
